@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CDCFIB Recruitment</title>
+  <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+  <style>
+    * {
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /*headedr.....................*/
+    header {
+      background-color: darkolivegreen;
+      color: white;
+      display: flex;
+      flex-wrap: wrap;
+      /*justify-content: space-between;*/
+      align-items: center;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 5px solid white;
+    }
+
+    .logo {
+      margin-left: 100px;
+      margin-right: 150px;
+      width: 89px;
+      border-radius: 20px;
+      padding: 0px;
+    }
+
+    .logo a {
+      color: white;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+    }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: bold;
+      transition: 0.4s ease;
+    }
+
+    nav ul li a:hover {
+      color: gray
+    }
+
+
+
+
+    .upper {
+      text-align: center;
+      justify-content: center;
+      background-color: darkgreen;
+      padding: 20px;
+
+    }
+
+    .official {
+      color: white;
+      text-transform: capitalizel;
+      font-size: 80px;
+    }
+
+    .welcome {
+      color: white;
+      font-size: 27px;
+    }
+
+    /*
+
+    .images, .team {
+        background-color: whitesmoke;
+    margin: 0px;
+    text-align: center;
+        border-top: 7px solid olive;;
+}
+
+.image-gallery, .team-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image-gallery img, .team-gallery img {
+    width: 200px;
+    height: auto;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}*/
+
+
+
+
+    .hero {
+      display: flex;
+      flex-direction: row;
+      text-align: center;
+      justify-content: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin: 10px 100px 10px 100px;
+      background-color: darkolivegreen;
+      width: auto%;
+
+    }
+
+
+    .NAP,
+    .RAP {
+      background-color: white;
+      margin: 30px;
+      padding: 10px;
+      border-radius: 20px;
+    }
+
+    .heroimg {
+      width: 89px;
+    }
+
+
+
+
+
+    .btn {
+      background-color: darkolivegreen;
+      cursor: pointer;
+      color: white;
+      border-radius: 20px 0 20px 0px;
+      padding: 5px;
+      transition: 0.4s ease;
+      border: 3px solid black;
+      width: 400px;
+      min-height: 40px;
+      max-height: 50px;
+      margin: 10px;
+      font-style: italic;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: white;
+      color: darkolivegreen;
+      border: 3px solid darkolivegreen;
+    }
+
+    .RI{
+      width: 400px;
+      min-height: 50px;
+      max-height: 60px;
+      margin: 10px;
+      border: 3px solid whitesmoke;
+      border-radius: 10px;
+      padding-left: 10px;
+    }
+
+
+
+    .PAH{
+      color: white;
+      margin-left: 200px;
+      width: 857px;
+      height: 50px;
+      border-radius: 10px 10px 0px 0px;
+      padding-left: 20px;
+      background-color: darkolivegreen;
+      margin-top: 40px;
+      border-bottom: 8px solid darkgreen;
+      padding-top: 10px;
+    }
+    .PAS{
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      background-color: whitesmoke;
+      justify-content: center;
+      justify-content: space-around;
+      align-items: center;
+      text-align: center;
+      margin: 0px 200px 0px 200px;
+      border-radius: 0px 0px 10px 10px;
+    }
+
+    .PAIMG{
+      width: 100px;
+    }
+
+    .APRS{
+      background-color: whitesmoke;
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+
+    .APRE{
+      margin: 0px 200px 0px 200px;
+      background-color: white;
+            border-radius: 30px;
+            border: 10px solid darkolivegreen;
+            padding: 40px;
+    }
+    .APIN{
+            color: darkolivegreen;
+      font-weight: bolder;
+            margin-left: 10px;
+
+    }
+
+
+    .IMNOT{
+      background-color: whitesmoke;
+      margin-top: 20px;
+      border-left: 5px solid darkolivegreen;
+
+    }
+
+    .lli{
+      list-style: none;
+            margin-left: 10px;
+
+    }
+    footer{
+      background-color: darkolivegreen;
+      color: white;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+
+    <div class="logol">
+      <a href=""><img src="images/logo.png" alt="logo" class="logo"></a>
+
+
+    </div>
+    <nav>
+      <ul>
+        <h1>CDCFIB Official Recruitment Portal 2025</h1>
+
+      </ul>
+    </nav>
+    <div class="logo">
+      <a href=""><img src="images/ngn-icon.svg" alt="logo" class="logor"></a>
+    </div>
+    </div>
+
+  </header>
+
+  <section class="upper">
+    <b class="official">Official <br> Recruitment <br> Portal 2025</b>
+    <div class="welcome">
+      Welcome to the official recruitment website for Civil Defence,
+      <br>Correctional, Fire and Immigration Services Board.
+      Begin your journey to serve with honor, integrity, and national pride.
+    </div>
+  </section>
+  <!---   <section class="images">
+    <h1>Official Recruitment Portal</h1>
+    <h5>Welcome to the official recruitment website for Civil Defence, Correctional, Fire and Immigration Services Board. Begin your journey to serve with honor, integrity, and national pride.</h2>
+</h5>
+      <div class="image-gallery">
+      <div> <img src="images/logo.png" alt="Advertising Image 1">
+<h2>New ApplicationStart</2><p> a new applicativices.</p>
+<p>ddddddddddddddddddddddd</p> </div>     
+
+        <div> <img src="images/logo.png" alt="Advertising Image 1">
+<h2>New ApplicationStart</2><p> a new application for recr.</p> </div>     
+
+    </div>-->
+  </section>
+
+  <b>⚠ Important Notice:</b> <i>ad the application guidelines carefully before proceeding. You can apply for ONLY one of
+    the four Paramilitary Services. Submitting more than one application will lead to disqualification from the
+    recruitment process. Your National Identification Number (NIN) and Phone Number will serve as your unique
+    application ID. No payment is required to submit this application.</i>
+
+  <section class="hero">
+
+    <div class="NAP"><img src="images/logo.png" alt="" class="heroimg">
+      <h2 class="NA">New Application</h2>
+      <p>Start a new application for recruitment into any of our services.</p>
+      <a style="text-decoration: none; color: black;
+      " href="position.html">
+      <button type="button" class="btn">Start Application</button></a>
+    </div>
+    <div class="RAP"><img src="images/logo.png" alt="" class="heroimg">
+      <h2 class="RA">Retrieve Application</h2>
+      <p>Continue or Check the status of your existing application.</p>
+
+      <br><label for="NIN" class="RNIN">National Identity Number *</label><br>
+      <input type="text" name="NIN" id="NIN" placeholder="Enter Your NIN" class="RI" required><br>
+      <label for="Phone" class="RP">Phone Number *</label><br>
+      <input type="text" name="Phone" id="Phone" placeholder="Enter Your Phone Number" class="RI" required>
+      <br><button type="button" class="btn">Retrieve Application</button>
+    </div>
+    </section>
+    
+            <h2 class="PAH">Participating Agencies</h2>
+      <section class="PAS">
+        <div class="mm"><img src="images/corrections.png" alt="" class="PAIMG">
+            <h4 class="agency">Nigerian <br> Correctional <br> Service</h4>
+            <p>Safe custody and <br> rehabilitation</p>
+        </div>
+
+        <div><img src="images/immigrationLogo.svg" alt="" class="PAIMG">
+            <h4 class="agency">Nigeria <br> Immigration <br> Service  </h4>
+            <p>Border security and <br> control</p>
+        </div>
+
+        <div><img src="images/fff.svg" alt="" class="PAIMG">
+            <h4 class="agency">Federal Fire <br> Service</h4>
+            <p>Fire prevention and <br> rescue</p>
+        </div>
+
+        <div><img src="images/nscdc.png" alt="" class="PAIMG">
+            <h4 class="agency">Nigeria Security & <br> Civil Defence <br> Corps</h4>
+            <p>Protecting national <br> infrastructure</p>
+        </div>
+
+        <div>
+        <div><img src="images/CDCFIB.png" alt="" class="PAIMG">
+            <h4 class="agency">CDCFIB Board</h4>
+            <p>Building disciplined, <br> motivated, and <br> effective <br> paramilitary services</p>
+        </div>
+      </section>
+
+
+
+<section class="APRS">
+  <div class="APRE">
+       <h1 class="APIN">Application Instructions</h1>
+       <div>Please read all instructions carefully before proceeding</div>
+                 <div class="IMNOT"> 
+                  <h1 class="APIN">Important Notice</h1>
+                  <ul>
+                    <li class="lli">Please read all instructions carefully before proceeding with 
+                      your application.</li>
+<li class="lli">Your National Identification Number (NIN) and Phone Number will serve as your
+   unique application ID.
+</li>
+<li class="lli">No payment is required to submit this application.</li>
+                  </ul>
+               </div>
+ <div>
+           <h1 class="APIN" style="margin-top: 20px; margin-bottom: 10px;"> How to Complete Your Application</h1>
+ <ol>
+   <li>Ensure you have a valid National Identification Number (NIN)</li>
+  <li>Gather all required documents (see list below)</li>
+  <li>Fill in all required fields accurately</li>
+  <li>Review your information before submission</li>
+  <li>Submit before the deadline: <b>August 4, 2025</b></li>
+ </ol>
+
+    <h1 class="APIN" style="margin-top: 20px; margin-bottom: 10px;">Required Documents</h1>
+    <li>Birth Certificate</li>
+    <li>Local Government Idenyification</li>
+    <li>Passport Photograph</li>
+    <h1 class="APIN" style="margin-top: 20px; margin-bottom: 10px;">Eligibility Criteria</h1>
+    <li>Nigerian citizen by birth</li>
+<li> Age range: 18 to 35 years</li>
+ <li>height: 1.65m for males, 1.60m for females</li>
+<li>Physically and mentally fit</li>
+<li>No criminal record</li>
+ </div>
+  </div>
+</section>
+<footer>
+  <div style="margin-right: 100px;">
+    <h4 style="margin-bottom: 10px; font-weight: bolder;">CDCFIB Recruitment Portal</h4>
+    <p>Official recruitment platform for Civil Defence,
+      <br> Correctional, Fire and Immigration Services Board</p>
+  </div>
+
+  <div>
+    <h4 style="margin-bottom: 10px; font-weight: bolder;">Contact</h4>
+    <p>info@cdcfib.gov.ng <br>
+Abuja, Nigeria</p>
+      </div>
+      <div>____________________________________________________________________________________________________________________</div>
+<div>© 2025 CDCFIB. All rights reserved. | Ministry of Interior (MOI)
+<br>
+Visit: recruitment.cdcfib.gov.ng</div>
+    </footer>
+
+</body>
+
+</html>
